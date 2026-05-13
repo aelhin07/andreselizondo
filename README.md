@@ -1,1 +1,2 @@
 # andreselizondo
+I’m a very goal-oriented person who likes staying busy and always finding ways to improve myself. I’m passionate about finance, business, technology, and learning how AI can be applied in the real world. Right now, I’m focused on finishing school, building experience through projects, and growing my skills in investing and Python. Outside of work and school, I enjoy following sports, keeping up with the stock market, trying new things, going to games, and spending quality time with friends and family
